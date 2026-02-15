@@ -2,7 +2,7 @@
 
 A modern, beautiful, and fully responsive personal portfolio website built with Next.js 14 (App Router) and Tailwind CSS, optimized for deployment on Vercel.
 
-## 🚀 Features
+## Features
 
 - **Modern Tech Stack**: Next.js 14 with App Router, TypeScript, Tailwind CSS
 - **Dark Theme**: Sleek dark theme with subtle gradients and Web3 aesthetic
@@ -13,7 +13,7 @@ A modern, beautiful, and fully responsive personal portfolio website built with 
 - **Accessible**: Semantic HTML5 with good contrast ratios
 - **Clean Code**: Well-structured, reusable components with TypeScript
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Framework**: Next.js 14 (App Router)
 - **Language**: TypeScript
@@ -22,7 +22,7 @@ A modern, beautiful, and fully responsive personal portfolio website built with 
 - **Icons**: React Icons
 - **Deployment**: Vercel
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 my-portfolio/
@@ -48,7 +48,7 @@ my-portfolio/
 └── README.md
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -80,7 +80,7 @@ my-portfolio/
 4. **Open your browser**
    Navigate to [http://localhost:3000](http://localhost:3000)
 
-## 📝 Customization
+## Customization
 
 ### Personal Information
 
@@ -104,7 +104,7 @@ Update the following files with your information:
 - **Hero Section**: Update headline and description in `components/Hero.tsx`
 - **SEO**: Modify metadata in `app/layout.tsx`
 
-## 🌐 Deployment
+## Deployment
 
 ### Vercel (Recommended)
 
@@ -136,7 +136,7 @@ Create `.env.local` for local development:
 # NEXT_PUBLIC_API_URL=your-api-url
 ```
 
-## 🎯 Sections Included
+## Sections Included
 
 1. **Hero Section**: Eye-catching introduction with CTA buttons
 2. **About Section**: Personal story and background
@@ -146,13 +146,13 @@ Create `.env.local` for local development:
 6. **Contact Section**: Contact form and social links
 7. **Footer**: Copyright and additional links
 
-## 📱 Responsive Design
+## Responsive Design
 
 - **Mobile**: < 768px
 - **Tablet**: 768px - 1024px  
 - **Desktop**: > 1024px
 
-## 🎨 Design Features
+## Design Features
 
 - **Dark Theme**: Professional dark background with gradient accents
 - **Typography**: Clean, readable font hierarchy
@@ -160,7 +160,7 @@ Create `.env.local` for local development:
 - **Loading States**: Skeleton screens and smooth animations
 - **Error Handling**: Graceful error states and fallbacks
 
-## 🔧 Development Commands
+## Development Commands
 
 ```bash
 # Development server
@@ -176,14 +176,14 @@ npm run start
 npm run lint
 ```
 
-## 📊 Performance
+## Performance
 
 - **Lighthouse Score**: 95+ in all categories
 - **Core Web Vitals**: Optimized for LCP, FID, CLS
 - **Bundle Size**: Optimized with code splitting
 - **Images**: Optimized with Next.js Image component
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
@@ -191,11 +191,11 @@ npm run lint
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - Built with [Next.js](https://nextjs.org/)
 - Styled with [Tailwind CSS](https://tailwindcss.com/)
@@ -205,6 +205,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Created with ❤️ by Samuel Omisakin**
+**Created by Samuel Omisakin**
 
 For any questions or collaboration opportunities, reach out at samuel.damilare@example.com
